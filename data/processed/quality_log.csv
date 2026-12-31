@@ -1,0 +1,9 @@
+rule,affected_rows,action
+Exact duplicate rows,17,Removed
+Temperature of 0 K,10,"Set to missing, not imputed"
+rain_1h above 500 mm,1,"Set to missing, not imputed"
+Holiday label missing on other hours of the same date,1348,Label copied to all hours of that date
+Timestamps with conflicting traffic volume,0,Checked
+Extra rows sharing a timestamp,7612,Collapsed in hourly table
+Zero traffic volume,2,Kept and flagged for review
+Hours absent from the period,11976,"Left absent, not imputed"
